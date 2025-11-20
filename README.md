@@ -13,7 +13,7 @@ Detail
 - tutorial 9: Channels
 - tutorial 10: Generics
 
-You can install Golang in your local machine, or you can use docker, run "docker compose up" and work in container window if you are super lazy to install Golang :)).
+You can install Golang in your local machine, or you can use docker, run "docker compose up" and work in container window if you are super lazy to install Golang (Like me :)).
 
 (You can follow up the step to run tutorial in tutorial1/README.md)
 
