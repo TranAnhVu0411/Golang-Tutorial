@@ -1,0 +1,10 @@
+version: "3.9"
+
+services:
+  golang:
+    image: golang:1.23
+    container_name: go-dev
+    working_dir: /app
+    volumes:
+      - ./:/app
+    command: sleep infinity   # keep container running

@@ -1,0 +1,14 @@
+[
+  {
+    "Name": "Alice Johnson",
+    "Email": "alice.johnson@example.com"
+  },
+  {
+    "Name": "Bob Smith",
+    "Email": "bob.smith@company.net"
+  },
+  {
+    "Name": "Carol Lee",
+    "Email": "carol.lee@mail.org"
+  }
+]
